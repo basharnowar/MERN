@@ -1,0 +1,5 @@
+1- (Tesla, Mercedes)
+2- (Elon)
+3- (password = 12345)
+4- (2,5,2) -> (2,5), (2,2)
+5- (value, undefined, 5)
